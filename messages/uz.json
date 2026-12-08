@@ -1,0 +1,6 @@
+{
+  "app": { "name": "Navbat24", "slogan": "Navbat kutmang. Vaqtingizni boshqaring." },
+  "nav": { "home": "Bosh sahifa", "calendar": "Kalendar", "appointments": "Bronlar", "queue": "Elektron navbat", "services": "Xizmatlar", "employees": "Xodimlar", "customers": "Mijozlar", "branches": "Filiallar", "qrStudio": "QR Studio", "reminders": "Eslatmalar", "analytics": "Statistika", "reports": "Hisobotlar", "settings": "Sozlamalar" },
+  "landing": { "heroTitle": "Biznesingizdagi navbatlarni raqamlashtiring.", "heroSubtitle": "Mijozlar bronlari, xodimlar ish jadvali va elektron navbatlarni yagona zamonaviy platformada boshqaring.", "ctaStart": "Bepul boshlash", "ctaDemo": "Demo ko'rish" },
+  "common": { "save": "Saqlash", "cancel": "Bekor qilish", "delete": "O'chirish", "edit": "Tahrirlash", "create": "Yaratish", "search": "Qidirish", "loading": "Yuklanmoqda...", "noData": "Ma'lumot yo'q" }
+}

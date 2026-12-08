@@ -1,0 +1,6 @@
+{
+  "app": { "name": "Navbat24", "slogan": "Less waiting. More control over your time." },
+  "nav": { "home": "Dashboard", "calendar": "Calendar", "appointments": "Appointments", "queue": "E-Queue", "services": "Services", "employees": "Employees", "customers": "Customers", "branches": "Branches", "qrStudio": "QR Studio", "reminders": "Reminders", "analytics": "Analytics", "reports": "Reports", "settings": "Settings" },
+  "landing": { "heroTitle": "Digitize your business queues.", "heroSubtitle": "Manage customer bookings, employee schedules, and electronic queues in one modern platform.", "ctaStart": "Start free", "ctaDemo": "View demo" },
+  "common": { "save": "Save", "cancel": "Cancel", "delete": "Delete", "edit": "Edit", "create": "Create", "search": "Search", "loading": "Loading...", "noData": "No data" }
+}
